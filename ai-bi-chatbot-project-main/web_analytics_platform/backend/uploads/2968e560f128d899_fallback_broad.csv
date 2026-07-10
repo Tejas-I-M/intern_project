@@ -1,0 +1,13 @@
+Transaction ID,Date,Customer ID,Gender,Age,Product Category,Region,Country,Total Amount
+T0001,2024-01-01,C001,M,30.0,Electronics,North,US,220.0
+T0002,2024-01-05,C002,F,28.0,Beauty,South,US,180.0
+T0003,2024-01-10,C001,M,30.0,Electronics,North,US,340.0
+T0004,2024-01-15,C003,F,35.0,Grocery,West,US,90.0
+T0005,2024-01-20,C002,F,28.0,Beauty,,US,210.0
+T0006,2024-01-25,C004,,41.0,Home,East,US,140.0
+T0007,2024-02-01,C005,M,33.0,Electronics,North,US,500.0
+T0008,2024-02-05,C001,F,,Beauty,South,US,260.0
+T0009,2024-02-10,C006,M,29.0,Grocery,West,US,120.0
+T0010,2024-02-15,C002,F,28.0,Electronics,South,US,330.0
+T0011,2024-02-20,C004,M,41.0,Home,East,US,170.0
+T0012,2024-02-25,C007,F,45.0,Beauty,North,US,290.0

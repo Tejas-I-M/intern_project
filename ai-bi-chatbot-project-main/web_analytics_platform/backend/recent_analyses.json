@@ -1,0 +1,189 @@
+{
+  "rex91320@gmail.com": [
+    {
+      "file_id": "371f2b0613eeb7d0",
+      "dataset_name": "ecommerce_customer_behavior_dataset.csv",
+      "analyzed_at": "2026-05-19T12:52:48.905440",
+      "summary": {
+        "total_revenue": 4915544.57,
+        "average_order_value": 983.108914,
+        "unique_customers": 5000,
+        "total_orders": 5000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "371f2b0613eeb7d0",
+      "dataset_name": "ecommerce_customer_behavior_dataset.csv",
+      "analyzed_at": "2026-05-19T12:52:48.824448",
+      "summary": {
+        "total_revenue": 4915544.57,
+        "average_order_value": 983.108914,
+        "unique_customers": 5000,
+        "total_orders": 5000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "e91894de0972a1c3",
+      "dataset_name": "ecommerce_customer_behavior_dataset.csv",
+      "analyzed_at": "2026-05-18T01:05:34.567998",
+      "summary": {
+        "total_revenue": 4915544.57,
+        "average_order_value": 983.108914,
+        "unique_customers": 5000,
+        "total_orders": 5000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "e91894de0972a1c3",
+      "dataset_name": "ecommerce_customer_behavior_dataset.csv",
+      "analyzed_at": "2026-05-18T01:05:34.496987",
+      "summary": {
+        "total_revenue": 4915544.57,
+        "average_order_value": 983.108914,
+        "unique_customers": 5000,
+        "total_orders": 5000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "ccb871f17c48f6a6",
+      "dataset_name": "ecommerce_customer_behavior_dataset.csv",
+      "analyzed_at": "2026-05-14T16:20:17.669049",
+      "summary": {
+        "total_revenue": 4915544.57,
+        "average_order_value": 983.108914,
+        "unique_customers": 5000,
+        "total_orders": 5000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ]
+}

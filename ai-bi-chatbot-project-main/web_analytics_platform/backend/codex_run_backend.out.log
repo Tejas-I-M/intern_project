@@ -1,0 +1,37 @@
+[PATH] Python import paths configured:
+   Project Root: C:\Users\Tejas\Desktop\buisinessanalytics platform\ai-bi-chatbot-project-main
+   Looking for nlp_query_understanding at: C:\Users\Tejas\Desktop\buisinessanalytics platform\ai-bi-chatbot-project-main\nlp_query_understanding
+[OK] nlp_query_understanding imported successfully
+[OK] analytics_engine imported successfully
+charts.py loaded
+✅ Scaler loaded
+✅ Segmentation model loaded
+✅ Forecast model loaded
+✅ Churn model loaded
+✅ Churn features loaded
+✅ Column mapper model loaded
+✅ Column mapper label encoder loaded
+[OK] Unified NLP Analytics Service Initialized
+   nlp_query_understanding NLP: Available
+   analytics_engine: Available
+   Gemini API: Configured
+✅ Services initialized
+✅ Unified NLP + Analytics Engine initialized
+✅ Team4 visualization integration: Enabled
+✅ Flask app initialized
+📁 Models path: C:\Users\Tejas\Desktop\buisinessanalytics platform\ai-bi-chatbot-project-main\web_analytics_platform\backend\..\models
+🔑 Gemini API configured: Yes
+🧹 Artifact cleanup worker started (max_age=48h, interval=60m)
+
+==================================================
+🚀 Nexus AI Backend Starting...
+==================================================
+Environment: development
+Debug Mode: True
+Use Reloader: False
+Upload Folder: C:\Users\Tejas\Desktop\buisinessanalytics platform\ai-bi-chatbot-project-main\web_analytics_platform\backend\uploads
+Server URL: http://127.0.0.1:5000
+==================================================
+
+ * Serving Flask app 'app'
+ * Debug mode: on
